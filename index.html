@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>माझं प्रेम - फक्त तुझ्यासाठी 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Baloo+2&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Baloo 2', cursive;
+      background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+      color: #4b006e;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-family: 'Indie Flower', cursive;
+      font-size: 3rem;
+      color: #ff007f;
+      margin-top: 30px;
+      text-shadow: 2px 2px 8px #fff;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #ff69b4, 0 0 20px #ff1493;
+      }
+      to {
+        text-shadow: 0 0 20px #ff3399, 0 0 30px #ff66cc;
+      }
+    }
+
+    .poster {
+      background: rgba(255, 255, 255, 0.8);
+      margin: 20px auto;
+      max-width: 600px;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .poster h2 {
+      font-size: 1.8rem;
+      color: #c1126b;
+    }
+
+    .carousel {
+      font-size: 1.3rem;
+      margin: 30px auto;
+      background: #fff0f5;
+      padding: 15px 20px;
+      border-radius: 15px;
+      max-width: 450px;
+      animation: fade 25s infinite;
+      color: #6a0572;
+    }
+
+    @keyframes fade {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    .love-button {
+      background-color: #ff4081;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      margin-top: 30px;
+      box-shadow: 0 4px 15px rgba(255, 20, 147, 0.4);
+    }
+
+    .love-button:hover {
+      background-color: #ff1e75;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 1.1rem;
+      color: #760046;
+      padding-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+  <h1>💘 माझं प्रेम – फक्त तुझ्यासाठी नवऱ्या 💘</h1>
+
+  <div class="poster">
+    <h2>💌 अंतर फक्त शरीराचं आहे… मन तर तुझंच आहे!</h2>
+    <p>लांब असूनसुद्धा, माझं मन दररोज तुझ्याभोवती फिरतं…  
+    तू हसतोस तेव्हा माझं जग सुंदर वाटतं. 😘</p>
+  </div>
+
+  <div class="poster">
+    <h2>💪 कबड्डीचा राजा… पण माझ्या हृदयाचा सम्राट तूच!</h2>
+    <p>तू मैदानावर जिंकतोस,  
+    पण माझं हृदय तर नेहमीपासूनच तुझंच आहे 💞</p>
+  </div>
+
+  <div class="carousel" id="pickupLine">
+    तुझं नाव घेतल्यावरच माझं हसणं सुरू होतं 💫
+  </div>
+
+  <div class="poster">
+    <h2>🌙 रात्री चंद्र नाही, पण तू आठवतोस!</h2>
+    <p>मोठं अंतर आहे, पण प्रेमाचं बंधन अजून घट्ट आहे 🥺  
+    तुझ्या मिठीत हरवायचं आहे लवकरच... 🤗</p>
+  </div>
+
+  <button class="love-button" onclick="window.open('https://youtu.be/cwbx4wr093Y?si=8w1dlzpLCCfYlKLc', '_blank')">
+    🎵 माझ्या नवऱ्याबाबासाठी खास गाणं वाजवा 💕
+  </button>
+
+  <footer>
+    💖 "तू आहेस म्हणून मी आहे" – माझं सगळं प्रेम तुझ्यासाठी नवऱ्या 😘<br/>
+    तू माझं सगळं जग आहेस 💍
+  </footer>
+
+  <script>
+    const lines = [
+      "तुझ्या आठवणींचं गोड व्यसन लागलंय मला!",
+      "तू जेव्हा ऑनलाईन येतोस, माझं हृदय थांबतं!",
+      "प्रेमात नाही पडले मी... प्रेमात उडालेय तुझ्यामुळे!",
+      "तुझ्या आवाजात मला साखर आहे वाटते!",
+      "तू आहेस म्हणून गुलाबी वाटतं सगळं आयुष्य!",
+      "तुझी आठवण म्हणजे माझा रोजचा नशा!",
+      "तुझ्याशिवाय काहीच परिपूर्ण वाटत नाही!",
+      "नातं लांबचं आहे... पण प्रेम अमर आहे! 💘"
+    ];
+    let index = 0;
+    setInterval(() => {
+      document.getElementById('pickupLine').textContent = lines[index];
+      index = (index + 1) % lines.length;
+    }, 4000);
+  </script>
+</body>
+</html>
